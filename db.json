@@ -1,0 +1,37 @@
+{
+  "tasks": [
+    {
+      "id": "t-1",
+      "title": "Интеграция Axios",
+      "description": "Настроить базовый экземпляр axios с baseURL для работы с json-server."
+    },
+    {
+      "id": "t-2",
+      "title": "Валидация форм",
+      "description": "Добавить проверку пустых полей при создании новой задачи и вывод ошибок."
+    },
+    {
+      "id": "t-3",
+      "title": "Анимации переходов",
+      "description": "Использовать <TransitionGroup> для плавного появления и удаления задач в списке."
+    }
+  ],
+  "completed_tasks": [
+    {
+      "id": "c-1",
+      "title": "Инициализация проекта",
+      "description": "Развернуто окружение Vite + Vue 3 (Composition API)."
+    },
+    {
+      "id": "c-2",
+      "title": "Настройка Pinia",
+      "description": "Создан TaskStore, реализованы базовые геттеры и экшены."
+    },
+    {
+      "id": "c-3",
+      "title": "Компоненты UI",
+      "description": "Разработаны переиспользуемые кнопки и карточки для списка задач."
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
